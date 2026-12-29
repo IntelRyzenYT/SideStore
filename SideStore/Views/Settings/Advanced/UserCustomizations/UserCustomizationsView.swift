@@ -119,7 +119,7 @@ struct UserCustomizationsView: View {
                     VStack(spacing: 0) {
                         toggleRow(
                             title: "On-Device Anisette",
-                            subtitle: "Run ADI emulation directly on device instead of remote servers",
+                            subtitle: "On-Device Anisette is currently unavailable due to Apple's recent changes in authentication.",
                             isOn: Binding(
                                 get: { useOnDeviceAnisette },
                                 set: { newValue in
@@ -128,6 +128,7 @@ struct UserCustomizationsView: View {
                                 }
                             )
                         )
+                        .disabled(true) // change this after ODA is fixed
                         
                         divider
                         

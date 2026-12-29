@@ -162,7 +162,7 @@ public actor AnisetteConfigManager {
             if let customDev = config.customDeviceID, !customDev.isEmpty { $0.deviceID = customDev }
             if let loc = config.customLocale, !loc.isEmpty { $0.locale = loc }
             if let tz = config.customTimeZone, !tz.isEmpty { $0.timeZone = tz }
-            if let serial = config.customSerialNumber, !serial.isEmpty { $0.serialNumber = serial }
+            if let serial = config.customSerialNumber, !serial.isEmpty { $0.serialNumber = serial } else { $0.serialNumber = AppConstants.Anisette.defaultDeviceSerialNumber }
             if let routing = config.customRoutingInfo, !routing.isEmpty { $0.routingInfo = routing }
         }
     }
