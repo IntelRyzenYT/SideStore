@@ -128,7 +128,8 @@ struct UserCustomizationsView: View {
                                 }
                             )
                         )
-                        .disabled(true) // change this after ODA is fixed
+                        .disabled(!UserCustomizations.useOnDeviceAnisette) // change this after ODA is fixed
+                        // allows a person to disable on-device anisette but not enable it
                         
                         divider
                         
